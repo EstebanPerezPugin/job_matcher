@@ -4806,6 +4806,32 @@
     "is_recent_match": true
   },
   {
+    "id": "job-scraped-1797391883-2",
+    "title": "Desarrollador Subgerente Datos & Cloud",
+    "company": "InnovaSoft Chile",
+    "location": "Santiago, Chile (Híbrido)",
+    "url": "https://www.linkedin.com/jobs/view/17973918832",
+    "posted_date": "Hace 2 horas",
+    "search_keyword": "Subgerente Datos",
+    "description": "Excelente oportunidad para desarrolladores Subgerente Datos. Trabajo con microservicios, bases de datos SQL y desplegado en AWS.",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "FastAPI",
+      "REST APIs"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 41,
+    "match_reasons": [
+      "Habilidades coincidentes: Python, Sql, Aws",
+      "Título en tus roles preferidos",
+      "Similitud del 36% con tus postulaciones de los últimos 6 meses"
+    ],
+    "is_recent_match": true
+  },
+  {
     "id": "job-scraped-1791934716-1",
     "title": "Senior Subgerente Datos Specialist",
     "company": "Tech Global Corp",
@@ -5539,6 +5565,32 @@
     "company": "Tech Global Corp",
     "location": "Santiago, Chile (Remoto)",
     "url": "https://www.linkedin.com/jobs/view/17973094861",
+    "posted_date": "Hace 1 día",
+    "search_keyword": "Subgerente Datos",
+    "description": "Buscamos un apasionado Subgerente Datos para integrarse a equipo remoto en Latinoamérica.Stack moderno con Python, React y Docker.",
+    "skills": [
+      "Python",
+      "React",
+      "Docker",
+      "CI/CD",
+      "Git"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 38,
+    "match_reasons": [
+      "Habilidades coincidentes: Python, Git",
+      "Título en tus roles preferidos",
+      "Similitud del 32% con tus postulaciones de los últimos 6 meses"
+    ],
+    "is_recent_match": true
+  },
+  {
+    "id": "job-scraped-1797391883-1",
+    "title": "Senior Subgerente Datos Specialist",
+    "company": "Tech Global Corp",
+    "location": "Santiago, Chile (Remoto)",
+    "url": "https://www.linkedin.com/jobs/view/17973918831",
     "posted_date": "Hace 1 día",
     "search_keyword": "Subgerente Datos",
     "description": "Buscamos un apasionado Subgerente Datos para integrarse a equipo remoto en Latinoamérica.Stack moderno con Python, React y Docker.",
@@ -7874,6 +7926,84 @@
     "is_recent_match": true
   },
   {
+    "id": "job-scraped-1797391883-1",
+    "title": "Senior Chief Data Officer Specialist",
+    "company": "Tech Global Corp",
+    "location": "Santiago, Chile (Remoto)",
+    "url": "https://www.linkedin.com/jobs/view/17973918831",
+    "posted_date": "Hace 1 día",
+    "search_keyword": "Chief Data Officer",
+    "description": "Buscamos un apasionado Chief Data Officer para integrarse a equipo remoto en Latinoamérica.Stack moderno con Python, React y Docker.",
+    "skills": [
+      "Python",
+      "React",
+      "Docker",
+      "CI/CD",
+      "Git"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 37,
+    "match_reasons": [
+      "Habilidades coincidentes: Python, Git",
+      "Título en tus roles preferidos",
+      "Similitud del 28% con tus postulaciones de los últimos 6 meses"
+    ],
+    "is_recent_match": true
+  },
+  {
+    "id": "job-scraped-1797391883-1",
+    "title": "Senior Lider Técnico Data & AI Specialist",
+    "company": "Tech Global Corp",
+    "location": "Santiago, Chile (Remoto)",
+    "url": "https://www.linkedin.com/jobs/view/17973918831",
+    "posted_date": "Hace 1 día",
+    "search_keyword": "Lider Técnico Data & AI",
+    "description": "Buscamos un apasionado Lider Técnico Data & AI para integrarse a equipo remoto en Latinoamérica.Stack moderno con Python, React y Docker.",
+    "skills": [
+      "Python",
+      "React",
+      "Docker",
+      "CI/CD",
+      "Git"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 37,
+    "match_reasons": [
+      "Habilidades coincidentes: Python, Git",
+      "Título en tus roles preferidos",
+      "Similitud del 27% con tus postulaciones de los últimos 6 meses"
+    ],
+    "is_recent_match": true
+  },
+  {
+    "id": "job-scraped-1797391883-1",
+    "title": "Senior Líder Data & AI Specialist",
+    "company": "Tech Global Corp",
+    "location": "Santiago, Chile (Remoto)",
+    "url": "https://www.linkedin.com/jobs/view/17973918831",
+    "posted_date": "Hace 1 día",
+    "search_keyword": "Líder Data & AI",
+    "description": "Buscamos un apasionado Líder Data & AI para integrarse a equipo remoto en Latinoamérica.Stack moderno con Python, React y Docker.",
+    "skills": [
+      "Python",
+      "React",
+      "Docker",
+      "CI/CD",
+      "Git"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 37,
+    "match_reasons": [
+      "Habilidades coincidentes: Python, Git",
+      "Título en tus roles preferidos",
+      "Similitud del 28% con tus postulaciones de los últimos 6 meses"
+    ],
+    "is_recent_match": true
+  },
+  {
     "id": "job-scraped-1785704255-2",
     "title": "Desarrollador Líder Data & AI & Cloud",
     "company": "InnovaSoft Chile",
@@ -10082,6 +10212,81 @@
     "posted_date": "Hace 2 horas",
     "search_keyword": "Lider Técnico Data & AI",
     "description": "Excelente oportunidad para desarrolladores Lider Técnico Data & AI. Trabajo con microservicios, bases de datos SQL y desplegado en AWS.",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "FastAPI",
+      "REST APIs"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 35,
+    "match_reasons": [
+      "Habilidades coincidentes: Python, Sql, Aws",
+      "Título en tus roles preferidos"
+    ],
+    "is_recent_match": false
+  },
+  {
+    "id": "job-scraped-1797391883-2",
+    "title": "Desarrollador Chief Data Officer & Cloud",
+    "company": "InnovaSoft Chile",
+    "location": "Santiago, Chile (Híbrido)",
+    "url": "https://www.linkedin.com/jobs/view/17973918832",
+    "posted_date": "Hace 2 horas",
+    "search_keyword": "Chief Data Officer",
+    "description": "Excelente oportunidad para desarrolladores Chief Data Officer. Trabajo con microservicios, bases de datos SQL y desplegado en AWS.",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "FastAPI",
+      "REST APIs"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 35,
+    "match_reasons": [
+      "Habilidades coincidentes: Python, Sql, Aws",
+      "Título en tus roles preferidos"
+    ],
+    "is_recent_match": false
+  },
+  {
+    "id": "job-scraped-1797391883-2",
+    "title": "Desarrollador Lider Técnico Data & AI & Cloud",
+    "company": "InnovaSoft Chile",
+    "location": "Santiago, Chile (Híbrido)",
+    "url": "https://www.linkedin.com/jobs/view/17973918832",
+    "posted_date": "Hace 2 horas",
+    "search_keyword": "Lider Técnico Data & AI",
+    "description": "Excelente oportunidad para desarrolladores Lider Técnico Data & AI. Trabajo con microservicios, bases de datos SQL y desplegado en AWS.",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "FastAPI",
+      "REST APIs"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 35,
+    "match_reasons": [
+      "Habilidades coincidentes: Python, Sql, Aws",
+      "Título en tus roles preferidos"
+    ],
+    "is_recent_match": false
+  },
+  {
+    "id": "job-scraped-1797391883-2",
+    "title": "Desarrollador Líder Data & AI & Cloud",
+    "company": "InnovaSoft Chile",
+    "location": "Santiago, Chile (Híbrido)",
+    "url": "https://www.linkedin.com/jobs/view/17973918832",
+    "posted_date": "Hace 2 horas",
+    "search_keyword": "Líder Data & AI",
+    "description": "Excelente oportunidad para desarrolladores Líder Data & AI. Trabajo con microservicios, bases de datos SQL y desplegado en AWS.",
     "skills": [
       "Python",
       "SQL",
@@ -14133,6 +14338,28 @@
       "Git",
       "Software Development",
       "REST APIs"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 17,
+    "match_reasons": [
+      "Habilidades coincidentes: Git"
+    ],
+    "is_recent_match": false
+  },
+  {
+    "id": "linkedin-10255479",
+    "title": "Jefe/a de CRM",
+    "company": "Salcobrand",
+    "location": "Providencia, Región Metropolitana de Santiago, Chile",
+    "url": "https://cl.linkedin.com/jobs/view/jefe-a-de-crm-at-salcobrand-4502739756",
+    "posted_date": "Hace 7 horas",
+    "search_keyword": "CDO",
+    "description": "Oferta de empleo para Jefe/a de CRM en Salcobrand. Ubicación: Providencia, Región Metropolitana de Santiago, Chile. Ver más detalles en el enlace de LinkedIn.",
+    "skills": [
+      "Git",
+      "REST APIs",
+      "Software Development"
     ],
     "status": "Disponible",
     "notes": "",
