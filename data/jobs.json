@@ -4911,6 +4911,32 @@
     "is_recent_match": true
   },
   {
+    "id": "job-scraped-1797470349-2",
+    "title": "Desarrollador Subgerente Datos & Cloud",
+    "company": "InnovaSoft Chile",
+    "location": "Santiago, Chile (Híbrido)",
+    "url": "https://www.linkedin.com/jobs/view/17974703492",
+    "posted_date": "Hace 2 horas",
+    "search_keyword": "Subgerente Datos",
+    "description": "Excelente oportunidad para desarrolladores Subgerente Datos. Trabajo con microservicios, bases de datos SQL y desplegado en AWS.",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "FastAPI",
+      "REST APIs"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 41,
+    "match_reasons": [
+      "Habilidades coincidentes: Python, Sql, Aws",
+      "Título en tus roles preferidos",
+      "Similitud del 36% con tus postulaciones de los últimos 6 meses"
+    ],
+    "is_recent_match": true
+  },
+  {
     "id": "job-scraped-1791934716-1",
     "title": "Senior Subgerente Datos Specialist",
     "company": "Tech Global Corp",
@@ -5696,6 +5722,32 @@
     "company": "Tech Global Corp",
     "location": "Santiago, Chile (Remoto)",
     "url": "https://www.linkedin.com/jobs/view/17974465481",
+    "posted_date": "Hace 1 día",
+    "search_keyword": "Subgerente Datos",
+    "description": "Buscamos un apasionado Subgerente Datos para integrarse a equipo remoto en Latinoamérica.Stack moderno con Python, React y Docker.",
+    "skills": [
+      "Python",
+      "React",
+      "Docker",
+      "CI/CD",
+      "Git"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 38,
+    "match_reasons": [
+      "Habilidades coincidentes: Python, Git",
+      "Título en tus roles preferidos",
+      "Similitud del 32% con tus postulaciones de los últimos 6 meses"
+    ],
+    "is_recent_match": true
+  },
+  {
+    "id": "job-scraped-1797470349-1",
+    "title": "Senior Subgerente Datos Specialist",
+    "company": "Tech Global Corp",
+    "location": "Santiago, Chile (Remoto)",
+    "url": "https://www.linkedin.com/jobs/view/17974703491",
     "posted_date": "Hace 1 día",
     "search_keyword": "Subgerente Datos",
     "description": "Buscamos un apasionado Subgerente Datos para integrarse a equipo remoto en Latinoamérica.Stack moderno con Python, React y Docker.",
@@ -13140,6 +13192,50 @@
     "skills": [
       "Python",
       "Data Analysis",
+      "SQL"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 19,
+    "match_reasons": [
+      "Habilidades coincidentes: Python, Sql"
+    ],
+    "is_recent_match": false
+  },
+  {
+    "id": "linkedin-5955783",
+    "title": "Jefe Data Scientist",
+    "company": "Sodimac",
+    "location": "Gran Santiago, Región Metropolitana de Santiago, Chile",
+    "url": "https://cl.linkedin.com/jobs/view/jefe-data-scientist-at-sodimac-4503243387",
+    "posted_date": "Hace 7 horas",
+    "search_keyword": "Lider Técnico Data & AI",
+    "description": "Oferta de empleo para Jefe Data Scientist en Sodimac. Ubicación: Gran Santiago, Región Metropolitana de Santiago, Chile. Ver más detalles en el enlace de LinkedIn.",
+    "skills": [
+      "Data Analysis",
+      "Python",
+      "SQL"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 19,
+    "match_reasons": [
+      "Habilidades coincidentes: Python, Sql"
+    ],
+    "is_recent_match": false
+  },
+  {
+    "id": "linkedin-5955783",
+    "title": "Jefe Data Scientist",
+    "company": "Sodimac",
+    "location": "Gran Santiago, Región Metropolitana de Santiago, Chile",
+    "url": "https://cl.linkedin.com/jobs/view/jefe-data-scientist-at-sodimac-4503243387",
+    "posted_date": "Hace 7 horas",
+    "search_keyword": "Líder Data & AI",
+    "description": "Oferta de empleo para Jefe Data Scientist en Sodimac. Ubicación: Gran Santiago, Región Metropolitana de Santiago, Chile. Ver más detalles en el enlace de LinkedIn.",
+    "skills": [
+      "Data Analysis",
+      "Python",
       "SQL"
     ],
     "status": "Disponible",
