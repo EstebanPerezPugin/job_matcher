@@ -12832,6 +12832,50 @@
     "is_recent_match": false
   },
   {
+    "id": "linkedin-1446604",
+    "title": "Encargado/a de Data",
+    "company": "ManpowerGroup Chile",
+    "location": "Las Condes, Región Metropolitana de Santiago, Chile",
+    "url": "https://cl.linkedin.com/jobs/view/encargado-a-de-data-at-manpowergroup-chile-4504537290",
+    "posted_date": "Hace 3 horas",
+    "search_keyword": "Subgerente Datos",
+    "description": "Oferta de empleo para Encargado/a de Data en ManpowerGroup Chile. Ubicación: Las Condes, Región Metropolitana de Santiago, Chile. Ver más detalles en el enlace de LinkedIn.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Data Analysis"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 20,
+    "match_reasons": [
+      "Habilidades coincidentes: Python, Sql"
+    ],
+    "is_recent_match": false
+  },
+  {
+    "id": "linkedin-1446604",
+    "title": "Encargado/a de Data",
+    "company": "ManpowerGroup Chile",
+    "location": "Las Condes, Región Metropolitana de Santiago, Chile",
+    "url": "https://cl.linkedin.com/jobs/view/encargado-a-de-data-at-manpowergroup-chile-4504537290",
+    "posted_date": "Hace 3 horas",
+    "search_keyword": "Líder Data & AI",
+    "description": "Oferta de empleo para Encargado/a de Data en ManpowerGroup Chile. Ubicación: Las Condes, Región Metropolitana de Santiago, Chile. Ver más detalles en el enlace de LinkedIn.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Data Analysis"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 20,
+    "match_reasons": [
+      "Habilidades coincidentes: Python, Sql"
+    ],
+    "is_recent_match": false
+  },
+  {
     "id": "job-scraped-1785505953-2",
     "title": "Desarrollador Full Stack Engineer React Python & Cloud",
     "company": "InnovaSoft Chile",
@@ -15896,6 +15940,28 @@
       "REST APIs",
       "Git",
       "Software Development"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 16,
+    "match_reasons": [
+      "Habilidades coincidentes: Git"
+    ],
+    "is_recent_match": false
+  },
+  {
+    "id": "linkedin-1458813",
+    "title": "Head of Growth & Digital Marketing",
+    "company": "AGS Youth Soccer Club",
+    "location": "Gran Santiago, Región Metropolitana de Santiago, Chile",
+    "url": "https://cl.linkedin.com/jobs/view/head-of-growth-digital-marketing-at-ags-youth-soccer-club-4504514553",
+    "posted_date": "Hace 9 horas",
+    "search_keyword": "CDO",
+    "description": "Oferta de empleo para Head of Growth & Digital Marketing en AGS Youth Soccer Club. Ubicación: Gran Santiago, Región Metropolitana de Santiago, Chile. Ver más detalles en el enlace de LinkedIn.",
+    "skills": [
+      "REST APIs",
+      "Software Development",
+      "Git"
     ],
     "status": "Disponible",
     "notes": "",
