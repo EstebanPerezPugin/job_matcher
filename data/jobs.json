@@ -18078,5 +18078,49 @@
       "Habilidades coincidentes: Git"
     ],
     "is_recent_match": false
+  },
+  {
+    "id": "linkedin-12144968",
+    "title": "Especialista de Ciencia de Datos y Analítica - Marketplace",
+    "company": "Mercado Libre",
+    "location": "Gran Santiago, Región Metropolitana de Santiago, Chile",
+    "url": "https://cl.linkedin.com/jobs/view/especialista-de-ciencia-de-datos-y-anal%C3%ADtica-marketplace-at-mercado-libre-4503518228",
+    "posted_date": "Hace 7 minutos",
+    "search_keyword": "Lider Técnico Data & AI",
+    "description": "Oferta de empleo para Especialista de Ciencia de Datos y Analítica - Marketplace en Mercado Libre. Ubicación: Gran Santiago, Región Metropolitana de Santiago, Chile. Ver más detalles en el enlace de LinkedIn.",
+    "skills": [
+      "REST APIs",
+      "Git",
+      "Software Development"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 10,
+    "match_reasons": [
+      "Habilidades coincidentes: Git"
+    ],
+    "is_recent_match": false
+  },
+  {
+    "id": "linkedin-12144968",
+    "title": "Especialista de Ciencia de Datos y Analítica - Marketplace",
+    "company": "Mercado Libre",
+    "location": "Gran Santiago, Región Metropolitana de Santiago, Chile",
+    "url": "https://cl.linkedin.com/jobs/view/especialista-de-ciencia-de-datos-y-anal%C3%ADtica-marketplace-at-mercado-libre-4503518228",
+    "posted_date": "Hace 7 minutos",
+    "search_keyword": "Líder Data & AI",
+    "description": "Oferta de empleo para Especialista de Ciencia de Datos y Analítica - Marketplace en Mercado Libre. Ubicación: Gran Santiago, Región Metropolitana de Santiago, Chile. Ver más detalles en el enlace de LinkedIn.",
+    "skills": [
+      "REST APIs",
+      "Git",
+      "Software Development"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 10,
+    "match_reasons": [
+      "Habilidades coincidentes: Git"
+    ],
+    "is_recent_match": false
   }
 ]
