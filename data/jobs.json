@@ -15628,6 +15628,28 @@
     "is_recent_match": false
   },
   {
+    "id": "linkedin-6425210",
+    "title": "Chief Financial Officer",
+    "company": "CONFIDENCIAL",
+    "location": "Gran Santiago, Región Metropolitana de Santiago, Chile",
+    "url": "https://cl.linkedin.com/jobs/view/chief-financial-officer-at-confidencial-4494872065",
+    "posted_date": "Hace 3 semanas",
+    "search_keyword": "CDO",
+    "description": "Oferta de empleo para Chief Financial Officer en CONFIDENCIAL. Ubicación: Gran Santiago, Región Metropolitana de Santiago, Chile. Ver más detalles en el enlace de LinkedIn.",
+    "skills": [
+      "REST APIs",
+      "Software Development",
+      "Git"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 17,
+    "match_reasons": [
+      "Habilidades coincidentes: Git"
+    ],
+    "is_recent_match": false
+  },
+  {
     "id": "job-scraped-1785505972-1",
     "title": "Senior AI Machine Learning Engineer Specialist",
     "company": "Tech Global Corp",
