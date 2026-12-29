@@ -16730,6 +16730,28 @@
     "is_recent_match": false
   },
   {
+    "id": "linkedin-7147927",
+    "title": "Jefe de Gestión de Información",
+    "company": "Esmax",
+    "location": "Las Condes, Región Metropolitana de Santiago, Chile",
+    "url": "https://cl.linkedin.com/jobs/view/jefe-de-gesti%C3%B3n-de-informaci%C3%B3n-at-esmax-4505024860",
+    "posted_date": "Hace 5 horas",
+    "search_keyword": "Chief Data Officer",
+    "description": "Oferta de empleo para Jefe de Gestión de Información en Esmax. Ubicación: Las Condes, Región Metropolitana de Santiago, Chile. Ver más detalles en el enlace de LinkedIn.",
+    "skills": [
+      "Git",
+      "Software Development",
+      "REST APIs"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 17,
+    "match_reasons": [
+      "Habilidades coincidentes: Git"
+    ],
+    "is_recent_match": false
+  },
+  {
     "id": "job-scraped-1785505972-1",
     "title": "Senior AI Machine Learning Engineer Specialist",
     "company": "Tech Global Corp",
@@ -19260,6 +19282,28 @@
       "Git",
       "REST APIs",
       "Software Development"
+    ],
+    "status": "Disponible",
+    "notes": "",
+    "match_score": 10,
+    "match_reasons": [
+      "Habilidades coincidentes: Git"
+    ],
+    "is_recent_match": false
+  },
+  {
+    "id": "linkedin-117275",
+    "title": "CFO - DG Medios",
+    "company": "Live Nation Entertainment",
+    "location": "Vitacura, Región Metropolitana de Santiago, Chile",
+    "url": "https://cl.linkedin.com/jobs/view/cfo-dg-medios-at-live-nation-entertainment-4501369871",
+    "posted_date": "Hace 2 semanas",
+    "search_keyword": "CDO",
+    "description": "Oferta de empleo para CFO - DG Medios en Live Nation Entertainment. Ubicación: Vitacura, Región Metropolitana de Santiago, Chile. Ver más detalles en el enlace de LinkedIn.",
+    "skills": [
+      "Git",
+      "Software Development",
+      "REST APIs"
     ],
     "status": "Disponible",
     "notes": "",
